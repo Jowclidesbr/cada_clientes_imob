@@ -1,0 +1,35 @@
+# Arquivos de configuração sensíveis
+config/config.php
+
+# Uploads de usuários
+uploads/avatars/*.jpg
+uploads/avatars/*.jpeg
+uploads/avatars/*.png
+uploads/avatars/*.gif
+!uploads/avatars/.htaccess
+!uploads/avatars/index.html
+
+# Logs
+logs/*.log
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Cache e temporários
+*.tmp
+*.cache
+*.bak
+*~
+
+# Arquivos de teste
+test_*.php
+teste_*.php
+debug_*.php
